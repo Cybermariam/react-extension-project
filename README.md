@@ -1,111 +1,221 @@
-# Frontend Mentor - Browser extensions manager UI
+# Browser Extensions Manager UI
 
-![Design preview for the Browser extensions manager UI coding challenge](./preview.jpg)
+A responsive and interactive browser extensions management dashboard built with React. The application provides a simple interface for viewing, managing, and organising browser extensions, with features for controlling extension status, filtering extensions, removing items, and switching between light and dark themes.
 
-## Welcome! 👋
+This project is my solution to the [Browser Extensions Manager UI challenge](https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp) by Frontend Mentor.
 
-Thanks for checking out this front-end coding challenge.
+## Table of Contents
 
-[Frontend Mentor](https://www.frontendmentor.io) challenges help you improve your coding skills by building realistic projects.
+- [Overview](#overview)
+  - [Project Features](#project-features)
+  - [Screenshots](#screenshots)
+  - [Live Demo](#live-demo)
+- [Technologies](#technologies)
+- [Getting Started](#getting-started)
+- [How It Works](#how-it-works)
+- [What I Learned](#what-i-learned)
+- [Challenges and Solutions](#challenges-and-solutions)
+- [Future Improvements](#future-improvements)
+- [AI Collaboration](#ai-collaboration)
+- [Acknowledgements](#acknowledgements)
+- [Author](#author)
 
-**To do this challenge, you need a basic understanding of HTML, CSS and JavaScript.**
+## Overview
 
-## The challenge
+The Browser Extensions Manager is a frontend application designed to demonstrate how users can manage a collection of browser extensions through an interactive dashboard.
 
-Your challenge is to build out this browser extension manager UI and get it looking as close to the design as possible.
+The interface focuses on usability, responsive design, and interactive functionality while providing a choice between light and dark themes.
 
-You can use any tools you like to help you complete the challenge. So if you've got something you'd like to practice, feel free to give it a go.
+### Project Features
 
-We provide the data for the extensions in a local `data.json` file. So you can use that to add the data dynamically if you choose.
+- Extension Management:View a collection of browser extensions in an organised card layout.
+- Status Control:Toggle individual extensions between active and inactive states.
+- Filtering:\*\* Filter the extension list to display all, active, or inactive extensions.
+- Remove Extensions:Remove extensions from the displayed collection.
+- Theme Switching: Switch between light and dark colour schemes.
+- Responsive Layout:Adapt the interface to different screen sizes, including mobile, tablet, and desktop.
+- Interactive Elements: Provide interactive controls and visual feedback for user actions.
 
-Your users should be able to: 
+### Screenshots
 
-- Toggle extensions between active and inactive states
-- Filter active and inactive extensions
-- Remove extensions from the list
-- Select their color theme
-- View the optimal layout for the interface depending on their device's screen size
-- See hover and focus states for all interactive elements on the page
+Add screenshots of your completed application below.
 
-Want some support on the challenge? [Join our community](https://www.frontendmentor.io/community) and ask questions in the **#help** channel.
+**Desktop View**
 
-## Where to find everything
+[Browser Extensions Manager Desktop Screenshot](./screenshot.png)
 
-Your task is to build out the project to the designs inside the `/design` folder. You will find both a mobile and a desktop version of the design. 
+### Live Demo
 
-The designs are in JPG static format. Using JPGs will mean that you'll need to use your best judgment for styles such as `font-size`, `padding` and `margin`. 
+- **Live Application:** https://reactextensionproject.netlify.app
+- **Source Code:** https://github.com/Cybermariam/react-extension-project
+- **Frontend Mentor Challenge:** https://www.frontendmentor.io/challenges/browser-extension-manager-ui-yNZnOfsMAp
 
-If you would like the Figma design file to gain experience using professional tools and build more accurate projects faster, you can [subscribe as a PRO member](https://www.frontendmentor.io/pro).
+## Technologies
 
-All the required assets for this project are in the `/assets` folder. The images are already exported for the correct screen size and optimized.
+The project was developed using the following technologies:
 
-We also include variable and static font files for the required fonts for this project. You can choose to either link to Google Fonts or use the local font files to host the fonts yourself. Note that we've removed the static font files for the font weights that aren't needed for this project.
+| Technology | Purpose |
 
-There is also a `style-guide.md` file containing the information you'll need, such as color palette and fonts.
+| React 19 | Building reusable UI components and managing application state. |
+| Vite 7 | Development server and frontend build tooling. |
+| JavaScript (ES6+) | Application logic and interactive functionality. |
+| Tailwind CSS 4 | Styling and responsive layouts. |
+| React Icons | Providing icons for interface elements. |
+| HTML5 | Structuring application content. |
+| CSS | Supporting visual presentation and layout. |
 
-## Using AI coding assistants
+### Development Tools
 
-We've included two files to help you if you're using AI coding assistants (like Claude, GitHub Copilot, Cursor, etc.) while working on this challenge:
+- Git and GitHub for version control and source code management.
+- Netlify for application deployment.
+- ESLint for code quality and linting.
 
-- `AGENTS.md` - Contains detailed instructions for AI assistants on how to help you with this challenge. It's tailored to this challenge's difficulty level, so the AI will provide guidance appropriate to your learning stage—offering more support for beginner challenges and encouraging more independence on advanced ones.
-- `CLAUDE.md` - A pointer file that directs Claude-based tools to the AGENTS.md instructions.
+## Getting Started
 
-**How to use them:** You don't need to do anything! These files are automatically detected by most AI coding tools. The AI will read them and adjust its behavior to be a better learning partner—guiding you toward solutions rather than just giving you the answers.
+Follow these steps to run the project locally.
 
-**Note:** These files are designed to help you *learn*, not to do the work for you. The AI is instructed to ask questions, give hints, and explain concepts rather than writing complete solutions.
+### Prerequisites
 
-## Building your project
+Ensure you have the following installed:
 
-Feel free to use any workflow that you feel comfortable with. Below is a suggested process, but do not feel like you need to follow these steps:
+- Node.js
+- npm
+- Git
 
-1. Initialize your project as a public repository on [GitHub](https://github.com/). Creating a repo will make it easier to share your code with the community if you need help. If you're not sure how to do this, [have a read-through of this Try Git resource](https://try.github.io/).
-2. Configure your repository to publish your code to a web address. This will also be useful if you need some help during a challenge as you can share the URL for your project with your repo URL. There are a number of ways to do this, and we provide some recommendations below.
-3. Look through the designs to start planning out how you'll tackle the project. This step is crucial to help you think ahead for CSS classes to create reusable styles.
-4. Before adding any styles, structure your content with HTML. Writing your HTML first can help focus your attention on creating well-structured content.
-5. Write out the base styles for your project, including general content styles, such as `font-family` and `font-size`.
-6. Start adding styles to the top of the page and work down. Only move on to the next section once you're happy you've completed the area you're working on.
+### Installation
 
-## Deploying your project
+**1. Clone the repository**
 
-As mentioned above, there are many ways to host your project for free. Our recommend hosts are:
+```bash
+git clone https://github.com/Cybermariam/react-extension-project.git
+```
 
-- [GitHub Pages](https://pages.github.com/)
-- [Vercel](https://vercel.com/)
-- [Netlify](https://www.netlify.com/)
+**2. Navigate into the project directory**
 
-You can host your site using one of these solutions or any of our other trusted providers. [Read more about our recommended and trusted hosts](https://medium.com/frontend-mentor/frontend-mentor-trusted-hosting-providers-bf000dfebe).
+```bash
+cd react-extension-project
+```
 
-## Create a custom `README.md`
+**3. Install dependencies**
 
-We strongly recommend overwriting this `README.md` with a custom one. We've provided a template inside the [`README-template.md`](./README-template.md) file in this starter code.
+```bash
+npm install
+```
 
-The template provides a guide for what to add. A custom `README` will help you explain your project and reflect on your learnings. Please feel free to edit our template as much as you like.
+**4. Start the development server**
 
-Once you've added your information to the template, delete this file and rename the `README-template.md` file to `README.md`. That will make it show up as your repository's README file.
+```bash
+npm run dev
+```
 
-## Submitting your solution
+**5. Open the application**
 
-Submit your solution on the platform for the rest of the community to see. Follow our ["Complete guide to submitting solutions"](https://medium.com/frontend-mentor/a-complete-guide-to-submitting-solutions-on-frontend-mentor-ac6384162248) for tips on how to do this.
+Visit the local URL displayed in your terminal, usually:
 
-Remember, if you're looking for feedback on your solution, be sure to ask questions when submitting it. The more specific and detailed you are with your questions, the higher the chance you'll get valuable feedback from the community.
+```text
+http://localhost:5173
+```
 
-## Sharing your solution
+### Available Scripts
 
-There are multiple places you can share your solution:
+| Command           | Description                            |
+| ----------------- | -------------------------------------- |
+| `npm run dev`     | Starts the Vite development server.    |
+| `npm run build`   | Builds the application for production. |
+| `npm run preview` | Previews the production build locally. |
+| `npm run lint`    | Runs ESLint to check the codebase.     |
 
-1. Share your solution page in the **#finished-projects** channel of our [community](https://www.frontendmentor.io/community). 
-2. Tweet [@frontendmentor](https://twitter.com/frontendmentor) and mention **@frontendmentor**, including the repo and live URLs in the tweet. We'd love to take a look at what you've built and help share it around.
-3. Share your solution on other social channels like LinkedIn.
-4. Blog about your experience building your project. Writing about your workflow, technical choices, and talking through your code is a brilliant way to reinforce what you've learned. Great platforms to write on are [dev.to](https://dev.to/), [Hashnode](https://hashnode.com/), and [CodeNewbie](https://community.codenewbie.org/).
+## How It Works
 
-We provide templates to help you share your solution once you've submitted it on the platform. Please do edit them and include specific questions when you're looking for feedback. 
+The application provides several interactive controls for managing the extension list.
 
-The more specific you are with your questions the more likely it is that another member of the community will give you feedback.
+1. Extension Status
 
-## Got feedback for us?
+Users can toggle an individual extension between active and inactive states.
 
-We love receiving feedback! We're always looking to improve our challenges and our platform. So if you have anything you'd like to mention, please email hi[at]frontendmentor[dot]io.
+2. Filtering
 
-This challenge is completely free. Please share it with anyone who will find it useful for practice.
+The filter controls allow users to organise the displayed extensions according to their status:
 
-**Have fun building!** 🚀
+- All: Displays the complete extension list.
+- Active: Displays active extensions.
+- Inactive: Displays inactive extensions.
+
+3. Removing Extensions
+
+Users can remove extensions from the displayed collection using the remove control on each extension card.
+
+4. Theme Switching
+
+Users can switch between light and dark themes to change the application's appearance.
+
+5. Responsive Interface
+
+The layout adjusts to different viewport sizes to provide a consistent experience across devices.
+
+## What I Learned
+
+This project provided an opportunity to strengthen my practical understanding of React and frontend development.
+
+Some of the key concepts I practised include:
+
+- Breaking an interface into reusable React components.
+- Managing component state using React Hooks.
+- Handling user interactions and updating the UI dynamically.
+- Rendering lists of data using JavaScript array methods.
+- Implementing filtering logic based on selected criteria.
+- Passing data and state between parent and child components.
+- Applying conditional styling for different interface states.
+- Using Tailwind CSS for responsive layouts.
+- Organising application code for readability and maintainability.
+
+One particularly valuable learning experience was understanding how state changes in React affect what users see on the screen, especially when multiple components depend on the same data.
+
+## Challenges and Solutions
+
+One of the main challenges was managing the state of individual extensions while ensuring that the interface responded correctly to user interactions.
+
+Implementing the filtering functionality also required understanding how to compare extension statuses with the currently selected filter.
+
+I approached these challenges by breaking the functionality into smaller tasks, testing individual interactions, debugging errors, and referring to documentation and learning resources.
+
+This process helped me develop a better understanding of React state management, component communication, and dynamic rendering.
+
+## Future Improvements
+
+There are several areas I would like to explore and improve as I continue developing my frontend skills:
+
+- Improve state management and data flow between components.
+- Refine component structure and reusability.
+- Strengthen accessibility, including keyboard navigation and focus management.
+- Improve error handling and user feedback.
+- Explore more advanced React patterns and application architecture.
+- Add automated tests to improve reliability.
+
+## AI Collaboration
+
+I used ChatGPT as a learning and debugging assistant during the development process.
+
+I used AI assistance to:
+
+- Understand unfamiliar React concepts.
+- Troubleshoot errors encountered during implementation.
+- Explore different approaches to solving development problems.
+- Clarify component behaviour and state management.
+- Reinforce my understanding of the technologies used.
+
+I used these interactions as learning opportunities to understand the reasoning behind implementation decisions rather than relying solely on generated code.
+
+## Acknowledgements
+
+- [Frontend Mentor](https://www.frontendmentor.io/) for providing the challenge, design resources, and opportunity to practise building realistic frontend applications.
+- The React and Tailwind CSS documentation for technical guidance.
+- The developer community and learning resources that helped me understand and resolve implementation challenges.
+
+## Author
+
+**Mariam Ademola**
+
+- GitHub: [@Cybermariam](https://github.com/Cybermariam)
+- Portfolio: [Osuolale Portfolio](https://osuolale-website.vercel.app)
+- Frontend Mentor: [My Frontend Mentor Profile](https://www.frontendmentor.io/)
